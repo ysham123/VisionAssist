@@ -1,6 +1,25 @@
-# VisionAssist 🔊👁️
+<div align="center">
 
-AI-powered vision assistant with real-time image captioning and voice interaction.
+# VisionAssist
+
+**Real-time camera image captioning (BLIP) with hands-free voice interaction and scene narration.**
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
+![BLIP](https://img.shields.io/badge/Model-BLIP_Captioning-0F172A?style=flat-square)
+![Web Speech](https://img.shields.io/badge/Voice-Web_Speech_API-0F172A?style=flat-square)
+
+[Features](#features) · [Quick start](#quick-start) · [Usage](#usage) · [API endpoints](#api-endpoints) · [Configuration](#configuration)
+
+</div>
+
+---
+
+```mermaid
+flowchart LR
+    CAM["Browser Webcam<br/>3s capture interval"] -->|frame| API["Python Backend<br/>app.py + ml_backend.py"]
+    API --> BLIP["BLIP Image Captioning"]
+    BLIP --> UI["Scene Description +<br/>Voice Synthesis & Chat"]
+```
 
 ## Features
 
